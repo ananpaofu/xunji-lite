@@ -64,6 +64,32 @@ const appPoints = document.getElementById('appPoints');
 const tabs = [...document.querySelectorAll('.app-tab')];
 const modeToggle = document.getElementById('modeToggle');
 
+const promoVideoBtn = document.getElementById('promoVideoBtn');
+const videoModal = document.getElementById('videoModal');
+const videoModalClose = document.getElementById('videoModalClose');
+const promoVideo = document.getElementById('promoVideo');
+
+function openVideoModal(){
+  if (!videoModal) return;
+  videoModal.hidden = false;
+  document.body.style.overflow = 'hidden';
+  if (promoVideo){
+    promoVideo.currentTime = 0;
+    const play = promoVideo.play();
+    if (play && typeof play.catch === 'function') play.catch(()=>{});
+  }
+}
+function closeVideoModal(){
+  if (!videoModal) return;
+  videoModal.hidden = true;
+  document.body.style.overflow = '';
+  if (promoVideo) promoVideo.pause();
+}
+if (promoVideoBtn) promoVideoBtn.addEventListener('click', openVideoModal);
+if (videoModalClose) videoModalClose.addEventListener('click', closeVideoModal);
+if (videoModal) videoModal.addEventListener('click', (e)=>{ if (e.target === videoModal) closeVideoModal(); });
+document.addEventListener('keydown', (e)=>{ if (e.key === 'Escape') closeVideoModal(); });
+
 function setScreen(key){
   const data = screens[currentLang][key];
   if (!data) return;
