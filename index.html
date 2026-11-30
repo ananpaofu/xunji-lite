@@ -3,75 +3,86 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="寻迹 XUNJI 精简版介绍网站：了解 App 与实物产品。">
+  <meta name="description" content="寻迹 XUNJI 精简版介绍网站：App 与实物产品。">
   <title>寻迹 XUNJI｜App 与实物产品</title>
-  <link rel="stylesheet" href="styles.css?v=1">
+  <link rel="stylesheet" href="styles.css?v=4">
 </head>
 <body>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+
   <header class="site-header">
     <a class="brand" href="#top" aria-label="寻迹首页">
       <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
       <span class="brand-name">寻迹 <b>XUNJI</b></span>
     </a>
     <nav class="site-nav" aria-label="主导航">
-      <a href="#app">App 介绍</a>
-      <a href="#product">实物产品</a>
+      <a href="#app" data-en="App" data-zh="App 介绍">App 介绍</a>
+      <a href="#product" data-en="Physical product" data-zh="实物产品">实物产品</a>
     </nav>
-    <a class="header-cta" href="https://ananpaofu.github.io/new-shouna-app/" target="_blank" rel="noopener">打开 App ↗</a>
+    <div class="header-actions">
+      <button type="button" class="header-btn" id="modeToggle" data-en="Slides" data-zh="演示版">演示版</button>
+      <div class="lang-switch" role="group" aria-label="语言切换">
+        <button type="button" class="lang-btn active" data-lang="zh">中文</button>
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <a class="header-cta" href="https://ananpaofu.github.io/new-shouna-app/" target="_blank" rel="noopener" data-en="Open app ↗" data-zh="打开 App ↗">打开 App ↗</a>
+    </div>
   </header>
 
   <main id="top">
-    <section class="hero">
+    <section class="hero" id="hero">
       <div class="hero-copy reveal">
-        <p class="eyebrow">XUNJI · FIND WHAT MATTERS</p>
-        <h1>让重要和常用的东西，<span>被温柔地记着。</span></h1>
-        <p class="hero-sub">寻迹把定位和语音回应放在一起。找钥匙、找手机、提醒离位，不再只靠记忆和翻遍整个房间。</p>
+        <p class="eyebrow" data-en="XUNJI · FIND WHAT MATTERS" data-zh="XUNJI · FIND WHAT MATTERS">XUNJI · FIND WHAT MATTERS</p>
+        <h1 data-en="A happier way to find what matters." data-zh="让重要和常用的东西，被温柔地记着。">让重要和常用的东西，<span>被温柔地记着。</span></h1>
+        <p class="hero-sub" data-en="XUNJI brings location and voice response together. Find keys, locate your phone and get left-behind alerts without searching the whole room again." data-zh="寻迹把定位和语音回应放在一起。找钥匙、找手机、提醒离位，不再只靠记忆和翻遍整个房间。">寻迹把定位和语音回应放在一起。找钥匙、找手机、提醒离位，不再只靠记忆和翻遍整个房间。</p>
         <div class="hero-actions">
-          <a class="btn primary" href="#app">了解 App</a>
-          <a class="btn ghost" href="#product">查看实物产品</a>
+          <a class="btn primary" href="#app" data-en="Explore the app" data-zh="了解 App">了解 App</a>
+          <a class="btn ghost" href="#product" data-en="See the product" data-zh="查看实物产品">查看实物产品</a>
         </div>
         <div class="hero-facts">
-          <div><b>3</b><span>核心界面</span></div>
-          <div><b>20m</b><span>离位提醒</span></div>
-          <div><b>4</b><span>关键能力</span></div>
+          <div><b>3</b><span data-en="CORE SCREENS" data-zh="核心界面">核心界面</span></div>
+          <div><b>20m</b><span data-en="LEFT-BEHIND ALERT" data-zh="离位提醒">离位提醒</span></div>
+          <div><b>4</b><span data-en="KEY FEATURES" data-zh="关键能力">关键能力</span></div>
         </div>
       </div>
       <div class="hero-visual reveal">
         <div class="halo" aria-hidden="true"></div>
-        <div class="phone-frame hero-phone">
-          <div class="phone-notch"></div>
-          <img src="assets/v3-home.png?v=1" alt="寻迹 App 设备联动首页">
+        <div class="hero-phone-wrap">
+          <div class="phone-frame hero-phone">
+            <div class="phone-notch"></div>
+            <img id="heroScreen" src="assets/v3-home-cn.png?v=4" alt="寻迹 App 设备联动首页">
+          </div>
         </div>
-        <p class="hero-caption">设备联动 · 地图上直接看到物品位置</p>
+        <p class="hero-caption" data-en="Device link · see item locations on the map" data-zh="设备联动 · 地图上直接看到物品位置">设备联动 · 地图上直接看到物品位置</p>
       </div>
     </section>
 
     <section class="section app-section" id="app">
       <div class="section-head reveal">
-        <p class="eyebrow">01 / APP</p>
-        <h2>一个 App，完成确认、呼唤和管理。</h2>
-        <p>界面围绕“找回”设计：首页看位置，声音页做呼唤，设置页管理设备与偏好。</p>
+        <p class="eyebrow" data-en="01 / APP" data-zh="01 / APP">01 / APP</p>
+        <h2 data-en="One app to confirm, call and manage." data-zh="一个 App，完成确认、呼唤和管理。">一个 App，完成确认、呼唤和管理。</h2>
+        <p data-en="Built around finding things: check locations at home, call items in Sound, and manage devices in Settings." data-zh="界面围绕“找回”设计：首页看位置，声音页做呼唤，设置页管理设备与偏好。">界面围绕“找回”设计：首页看位置，声音页做呼唤，设置页管理设备与偏好。</p>
       </div>
 
       <div class="app-showcase reveal">
         <div class="app-tabs" role="tablist" aria-label="App 界面切换">
-          <button type="button" class="app-tab active" data-screen="home" role="tab" aria-selected="true">设备联动</button>
-          <button type="button" class="app-tab" data-screen="sound" role="tab" aria-selected="false">声音呼唤</button>
-          <button type="button" class="app-tab" data-screen="me" role="tab" aria-selected="false">设置中心</button>
+          <button type="button" class="app-tab active" data-screen="home" role="tab" aria-selected="true" data-en="Device link" data-zh="设备联动">设备联动</button>
+          <button type="button" class="app-tab" data-screen="sound" role="tab" aria-selected="false" data-en="Voice call" data-zh="声音呼唤">声音呼唤</button>
+          <button type="button" class="app-tab" data-screen="me" role="tab" aria-selected="false" data-en="Settings" data-zh="设置中心">设置中心</button>
         </div>
         <div class="app-stage">
           <div class="phone-frame app-phone">
             <div class="phone-notch"></div>
-            <img id="appScreen" src="assets/v3-home.png?v=1" alt="寻迹 App 设备联动首页">
+            <img id="appScreen" src="assets/v3-home-cn.png?v=4" alt="寻迹 App 设备联动界面">
           </div>
           <div class="app-copy">
             <span class="app-kicker" id="appKicker">DEVICE LINK</span>
-            <h3 id="appTitle">设备联动</h3>
-            <p id="appDesc">把地图、定位和物品导航放在一起。打开首页，就能确认重要物品最后出现的位置。</p>
+            <h3 id="appTitle" data-en="Device link" data-zh="设备联动">设备联动</h3>
+            <p id="appDesc" data-en="Map, location and item navigation in one place. Open the home screen and see where an important item last appeared." data-zh="把地图、定位和物品导航放在一起。打开首页，就能确认重要物品最后出现的位置。">把地图、定位和物品导航放在一起。打开首页，就能确认重要物品最后出现的位置。</p>
             <ul id="appPoints">
-              <li>设备状态一目了然</li>
-              <li>地图与物品导航</li>
-              <li>快速进入呼唤功能</li>
+              <li data-en="Device status at a glance" data-zh="设备状态一目了然">设备状态一目了然</li>
+              <li data-en="Map and item navigation" data-zh="地图与物品导航">地图与物品导航</li>
+              <li data-en="Quick access to calling" data-zh="快速进入呼唤功能">快速进入呼唤功能</li>
             </ul>
           </div>
         </div>
@@ -80,86 +91,94 @@
       <div class="feature-grid reveal">
         <article>
           <span>01</span>
-          <h3>看到位置</h3>
-          <p>用地图和最后位置记录，减少盲目的翻找。</p>
+          <h3 data-en="See the location" data-zh="看到位置">看到位置</h3>
+          <p data-en="Use the map and last seen place to replace blind searching." data-zh="用地图和最后位置记录，减少盲目的翻找。">用地图和最后位置记录，减少盲目的翻找。</p>
         </article>
         <article>
           <span>02</span>
-          <h3>听到回应</h3>
-          <p>呼叫物品名称，语音模块回答“我在这里”。</p>
+          <h3 data-en="Hear an answer" data-zh="听到回应">听到回应</h3>
+          <p data-en="Call the item name and the voice tag answers “I am here”." data-zh="呼叫物品名称，语音模块回答“我在这里”。">呼叫物品名称，语音模块回答“我在这里”。</p>
         </article>
         <article>
           <span>03</span>
-          <h3>主动提醒</h3>
-          <p>超过 20 米自动提醒，也可以反向找手机。</p>
+          <h3 data-en="Get reminded" data-zh="主动提醒">主动提醒</h3>
+          <p data-en="Alert after 20 metres, and find your phone from the tag." data-zh="超过 20 米自动提醒，也可以反向找手机。">超过 20 米自动提醒，也可以反向找手机。</p>
         </article>
       </div>
     </section>
 
     <section class="section product-section" id="product">
       <div class="section-head reveal">
-        <p class="eyebrow">02 / PHYSICAL PRODUCT</p>
-        <h2>一个小挂件，把找回变成一次回应。</h2>
-        <p>挂件可以挂在钥匙、手机或眼镜上；平时几乎忘记它，需要时它会用声音告诉你位置。</p>
+        <p class="eyebrow" data-en="02 / PHYSICAL PRODUCT" data-zh="02 / PHYSICAL PRODUCT">02 / PHYSICAL PRODUCT</p>
+        <h2 data-en="A small pendant that turns finding into a response." data-zh="一个小挂件，把找回变成一次回应。">一个小挂件，把找回变成一次回应。</h2>
+        <p data-en="Clip it to keys, phone or glasses. It stays out of mind until it answers your call." data-zh="挂件可以挂在钥匙、手机或眼镜上；平时几乎忘记它，需要时它会用声音告诉你位置。">挂件可以挂在钥匙、手机或眼镜上；平时几乎忘记它，需要时它会用声音告诉你位置。</p>
       </div>
 
       <div class="product-grid">
         <div class="product-copy reveal">
           <div class="product-lead">
-            <span class="tag">实物产品定义</span>
-            <h3>轻、可挂、会回应。</h3>
-            <p>它不是另一个收纳工具，而是给日常重要物品加一层“可被找到”的能力。</p>
+            <span class="tag" data-en="PHYSICAL PRODUCT" data-zh="实物产品定义">实物产品定义</span>
+            <h3 data-en="Light, wearable, responsive." data-zh="轻、可挂、会回应。">轻、可挂、会回应。</h3>
+            <p data-en="Not another storage tool. It adds a findable layer to the everyday things that matter." data-zh="它不是另一个收纳工具，而是给日常重要物品加一层“可被找到”的能力。">它不是另一个收纳工具，而是给日常重要物品加一层“可被找到”的能力。</p>
           </div>
           <ul class="product-points">
-            <li><b>语音回应</b><span>叫一声，附近挂件回应“我在这里”。</span></li>
-            <li><b>离位播报</b><span>距离超过 20 米，播报“主人你丢下我了”。</span></li>
-            <li><b>自定义词</b><span>唤醒词、欢迎词和命令词都能在 App 中修改。</span></li>
-            <li><b>反向找手机</b><span>手机找不到时，也可以通过语音让它回应。</span></li>
+            <li><b data-en="Voice response" data-zh="语音回应">语音回应</b><span data-en="Call it nearby and the pendant answers “I am here”." data-zh="叫一声，附近挂件回应“我在这里”。">叫一声，附近挂件回应“我在这里”。</span></li>
+            <li><b data-en="Left-behind alert" data-zh="离位播报">离位播报</b><span data-en="Beyond 20 metres, it says “You left me behind”." data-zh="距离超过 20 米，播报“主人你丢下我了”。">距离超过 20 米，播报“主人你丢下我了”。</span></li>
+            <li><b data-en="Custom words" data-zh="自定义词">自定义词</b><span data-en="Wake word, welcome line and commands can be changed in the app." data-zh="唤醒词、欢迎词和命令词都能在 App 中修改。">唤醒词、欢迎词和命令词都能在 App 中修改。</span></li>
+            <li><b data-en="Find the phone" data-zh="反向找手机">反向找手机</b><span data-en="When the phone is misplaced, make it answer by voice." data-zh="手机找不到时，也可以通过语音让它回应。">手机找不到时，也可以通过语音让它回应。</span></li>
           </ul>
-          <div class="progress">
-            <span class="done">调研完成</span>
-            <span class="done">语音模块</span>
-            <span class="active">外壳打印</span>
-            <span>样品测试</span>
+          <div class="progress" role="group" aria-label="项目进度">
+            <button type="button" data-en="Research done" data-zh="调研完成">调研完成</button>
+            <button type="button" data-en="Voice module" data-zh="语音模块">语音模块</button>
+            <button type="button" class="active" data-en="Shell printing" data-zh="外壳打印">外壳打印</button>
+            <button type="button" data-en="Sample testing" data-zh="样品测试">样品测试</button>
           </div>
         </div>
 
         <div class="hardware reveal">
           <div class="hardware-head">
-            <h3>硬件组成</h3>
-            <p>定位器模块 · 纽扣电池 · ASRPRO 语音识别板 · 喇叭 · SD 卡 · 锂电池</p>
+            <h3 data-en="Hardware" data-zh="硬件组成">硬件组成</h3>
+            <p data-en="Locator module · coin cell · ASRPRO voice board · speaker · SD card · Li-ion battery" data-zh="定位器模块 · 纽扣电池 · ASRPRO 语音识别板 · 喇叭 · SD 卡 · 锂电池">定位器模块 · 纽扣电池 · ASRPRO 语音识别板 · 喇叭 · SD 卡 · 锂电池</p>
           </div>
           <div class="hardware-grid">
             <figure>
-              <img src="assets/hardware-asrpro.jpg?v=1" alt="ASRPRO 语音识别开发板">
-              <figcaption>ASRPRO 语音识别板</figcaption>
+              <img src="assets/hardware-asrpro.jpg?v=4" alt="ASRPRO 语音识别开发板">
+              <figcaption data-en="ASRPRO voice board" data-zh="ASRPRO 语音识别板">ASRPRO 语音识别板</figcaption>
             </figure>
             <figure>
-              <img src="assets/hardware-battery.jpg?v=1" alt="3V 纽扣电池与定位器模块">
-              <figcaption>纽扣电池与定位器</figcaption>
+              <img src="assets/hardware-battery.jpg?v=4" alt="纽扣电池与定位器模块">
+              <figcaption data-en="Coin cell and locator" data-zh="纽扣电池与定位器">纽扣电池与定位器</figcaption>
             </figure>
             <figure>
-              <img src="assets/hardware-kit.jpg?v=1" alt="语音模块、喇叭、SD 卡与电池套装">
-              <figcaption>语音模块与电池套装</figcaption>
+              <img src="assets/hardware-kit.jpg?v=4" alt="语音模块、喇叭、SD 卡与电池套装">
+              <figcaption data-en="Voice module and battery kit" data-zh="语音模块与电池套装">语音模块与电池套装</figcaption>
             </figure>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="closing reveal">
-      <p class="eyebrow">FINALLY</p>
-      <h2>不是又一项整理任务，<br>而是一句轻轻的回应。</h2>
-      <p>让匆忙的出门少一点慌张，也让重要和常用的东西，始终被温柔地记着。</p>
-      <a class="btn primary" href="https://ananpaofu.github.io/new-shouna-app/" target="_blank" rel="noopener">体验寻迹 App ↗</a>
+    <section class="closing reveal" id="closing">
+      <p class="eyebrow" data-en="FINALLY" data-zh="FINALLY">FINALLY</p>
+      <h2 data-en="Not another chore. Just a gentle answer." data-zh="不是又一项整理任务，而是一句轻轻的回应。">不是又一项整理任务，<br>而是一句轻轻的回应。</h2>
+      <p data-en="Less panic when leaving home, and a quiet confidence that what matters is always remembered." data-zh="让匆忙的出门少一点慌张，也让重要和常用的东西，始终被温柔地记着。">让匆忙的出门少一点慌张，也让重要和常用的东西，始终被温柔地记着。</p>
+      <a class="btn primary" href="https://ananpaofu.github.io/new-shouna-app/" target="_blank" rel="noopener" data-en="Try XUNJI app ↗" data-zh="体验寻迹 App ↗">体验寻迹 App ↗</a>
     </section>
   </main>
 
+  <button type="button" class="back-top" id="backTop" aria-label="返回顶部">↑</button>
+
+  <div class="slide-nav" aria-hidden="true">
+    <button type="button" id="slidePrev" aria-label="上一页">↑</button>
+    <span id="slideIndicator">01 / 04</span>
+    <button type="button" id="slideNext" aria-label="下一页">↓</button>
+  </div>
+
   <footer>
     <span>© 2026 寻迹 XUNJI</span>
-    <span>App 介绍 · 实物产品介绍</span>
+    <span data-en="App · Physical product" data-zh="App 介绍 · 实物产品介绍">App 介绍 · 实物产品介绍</span>
   </footer>
 
-  <script src="script.js?v=1"></script>
+  <script src="script.js?v=4"></script>
 </body>
 </html>
