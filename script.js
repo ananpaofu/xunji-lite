@@ -1,21 +1,21 @@
 const screens = {
   zh: {
     home: {
-      image: 'assets/v3-home-cn.png?v=12',
+      image: 'assets/v3-home-cn.png?v=14',
       kicker: 'DEVICE LINK',
       title: '设备联动',
       desc: '把地图、定位和物品导航放在一起。打开首页，就能确认重要物品最后出现的位置。',
       points: ['设备状态一目了然', '地图与物品导航', '快速进入呼唤功能']
     },
     sound: {
-      image: 'assets/v3-sound-cn.png?v=12',
+      image: 'assets/v3-sound-cn.png?v=14',
       kicker: 'VOICE CALL',
       title: '声音呼唤',
       desc: '输入物品名、一键呼唤或使用语音呼唤。找不到时，让物品用声音回应你。',
       points: ['输入物品名称', '一键呼唤与语音呼唤', '自定义呼叫词']
     },
     me: {
-      image: 'assets/v3-me-cn.png?v=12',
+      image: 'assets/v3-me-cn.png?v=14',
       kicker: 'SETTINGS',
       title: '设置中心',
       desc: '把界面设置、通知中心、账号安全和使用指南集中起来，去掉与找回无关的内容。',
@@ -24,21 +24,21 @@ const screens = {
   },
   en: {
     home: {
-      image: 'assets/v3-home-en.png?v=12',
+      image: 'assets/v3-home-en.png?v=14',
       kicker: 'DEVICE LINK',
       title: 'Device link',
       desc: 'Map, location and item navigation in one place. Open the home screen and see where an important item last appeared.',
       points: ['Device status at a glance', 'Map and item navigation', 'Quick access to calling']
     },
     sound: {
-      image: 'assets/v3-sound-en.png?v=12',
+      image: 'assets/v3-sound-en.png?v=14',
       kicker: 'VOICE CALL',
       title: 'Voice call',
       desc: 'Enter an item name, tap to call or use voice. When something is missing, let it answer back.',
       points: ['Enter an item name', 'Tap or voice call', 'Custom call words']
     },
     me: {
-      image: 'assets/v3-me-en.png?v=12',
+      image: 'assets/v3-me-en.png?v=14',
       kicker: 'SETTINGS',
       title: 'Settings',
       desc: 'Interface settings, notifications, account security and the guide are grouped together, with storage-only noise removed.',
@@ -91,8 +91,8 @@ function setLang(lang){
     if (value === undefined) return;
     if (el.tagName === 'H1'){
       el.innerHTML = currentLang === 'zh'
-        ? '用一种开心的方式，<span>找到重要和常用的东西。</span>'
-        : 'A happier way<br><span>to find what matters.</span>';
+        ? '<span class="hero-line">用一种开心的方式，</span><span class="hero-line hero-line-accent">找到重要和常用的东西。</span>'
+        : '<span class="hero-line">A happier way</span><span class="hero-line hero-line-accent">to find what matters.</span>';
     } else if (el.tagName === 'H2' && el.closest('.closing')){
       el.innerHTML = currentLang === 'zh'
         ? '不是又一项整理任务，<br>而是一句轻轻的回应。'
