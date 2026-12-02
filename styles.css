@@ -85,6 +85,17 @@ main{overflow:hidden}
 .hero-caption{position:relative;z-index:1;margin:32px 0 0;color:var(--ink-2);font-size:14px}
 
 .section{padding:110px clamp(20px,5vw,72px)}
+.why-section{background:linear-gradient(180deg,var(--green-soft),var(--bg));border-bottom:1px solid var(--line)}
+.why-grid{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.why-grid article{padding:30px 26px;border:1px solid var(--line);border-radius:22px;background:var(--surface);transition:transform .25s,box-shadow .25s,border-color .25s}
+.why-grid article:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(25,45,30,.08);border-color:var(--green)}
+.why-grid span{font-size:14px;font-weight:800;color:var(--green);letter-spacing:.14em}
+.why-grid h3{font-size:22px;margin:14px 0 10px}
+.why-grid p{margin:0;color:var(--ink-2);font-size:16px;line-height:1.8}
+.why-facts{max-width:1100px;margin:44px auto 0;display:flex;justify-content:center;gap:64px;flex-wrap:wrap}
+.why-facts div{display:flex;flex-direction:column;align-items:center;gap:2px}
+.why-facts b{font-size:36px;letter-spacing:-.04em;color:var(--green-dark)}
+.why-facts span{font-size:14px;color:var(--ink-2)}
 .section-head{max-width:820px;margin:0 auto 56px;text-align:center}
 .section-head h2{font-size:clamp(36px,4.4vw,58px)}
 .product-section .section-head h2{font-size:clamp(30px,3.2vw,48px);white-space:nowrap}
@@ -168,6 +179,14 @@ html.slides .hero-visual{min-height:500px;margin-right:80px}
 html.slides .hero .phone-frame{width:270px}
 html.slides .hero-caption{display:none}
 html.slides .slide-nav{right:14px}
+html.slides .why-section .section-head{margin-bottom:24px}
+html.slides .why-section .section-head h2{font-size:clamp(28px,3vw,42px)}
+html.slides .why-grid{gap:14px}
+html.slides .why-grid article{padding:20px 18px}
+html.slides .why-grid h3{font-size:19px;margin:10px 0 8px}
+html.slides .why-grid p{font-size:15px;line-height:1.6}
+html.slides .why-facts{margin-top:24px;gap:44px}
+html.slides .why-facts b{font-size:28px}
 html.slides .app-section .section-head{margin-bottom:16px}
 html.slides .app-showcase{max-width:940px;padding:26px 40px}
 html.slides .app-tabs{margin-bottom:20px}
@@ -198,6 +217,8 @@ html.slides .back-top{display:none}
   .product-grid{grid-template-columns:1fr}
   .app-stage{grid-template-columns:1fr;gap:36px}
   .feature-grid{grid-template-columns:1fr}
+  .why-grid{grid-template-columns:1fr}
+  .why-facts{gap:32px}
   .app-section .section-head h2{white-space:normal}
 }
 @media(max-width:700px){
